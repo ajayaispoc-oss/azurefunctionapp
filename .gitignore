@@ -1,0 +1,12 @@
+# Ignore local app secrets
+local.settings.json
+
+# Ignore Python dependencies
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Ignore editor configurations
+.vscode/
